@@ -1,0 +1,9 @@
+# Required for all backends
+requests>=2.31.0
+
+# Optional: Only install if using Replicate
+# replicate>=0.20.0
+
+# Optional: Only install if using OpenAI
+# openai>=1.0.0
+
